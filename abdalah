@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة عبدالله صالح عبدالله بن عمير للتصميم</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; line-height: 1.6; background: #f5f5f5; }
+        header { background: #8B4513; color: #fff; padding: 20px 0; text-align: center; }
+        nav a { color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        section { padding: 20px; background: #fff; margin: 10px auto; max-width: 900px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1, h2 { color: #333; }
+        ul { list-style: none; padding: 0; }
+        ul li { margin-bottom: 10px; }
+        footer { text-align: center; padding: 15px; background: #333; color: #fff; margin-top: 20px; }
+        .btn { display: inline-block; padding: 10px 20px; background: #8B4513; color: #fff; text-decoration: none; border-radius: 5px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>مؤسسة عبدالله صالح عبدالله بن عمير للتصميم</h1>
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#contact">اتصل بنا</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h2>مرحبًا بكم</h2>
+    <p>نقدم خدمات النجارة والتصميم الداخلي باحترافية عالية وجودة مضمونة. متخصصون في تركيب الأبواب، الشبابيك، إطارات الأبواب، الدرابزينات، المطابخ الخشبية، وأعمال الديكور الخشبي المبتكر.</p>
+    <a href="#contact" class="btn">اتصل بنا الآن</a>
+</section>
+
+<section id="about">
+    <h2>من نحن</h2>
+    <p>مؤسسة عبدالله صالح عبدالله بن عمير للتصميم هي مؤسسة رائدة في مجال النجارة والتصميم الخشبي. نتميز بخبرة طويلة في تنفيذ المشاريع السكنية والتجارية، مع التزامنا بالجودة والابتكار وتلبية احتياجات العملاء بأعلى معايير الدقة.</p>
+</section>
+
+<section id="services">
+    <h2>خدماتنا</h2>
+    <ul>
+        <li>تركيب الأبواب والشبابيك بجودة عالية</li>
+        <li>تصميم وتنفيذ المطابخ الخشبية</li>
+        <li>صناعة وتركيب الدرابزينات الخشبية</li>
+        <li>أعمال التصميم الداخلي والديكور الخشبي</li>
+        <li>تفصيل أثاث وخزائن حسب الطلب</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>اتصل بنا</h2>
+    <p>📍 العنوان: الرياض، حي المونسية</p>
+    <p>📱 الهاتف: 0557162778</p>
+    <p>✉️ البريد الإلكتروني: haniyassin580@gmail.com</p>
+    <p>🕒 ساعات العمل: كل يوم ما عدا الجمعة من 9 صباحًا إلى 10 مساءً</p>
+</section>
+
+<section id="policy">
+    <h2>سياسة الخصوصية</h2>
+    <p>جميع المعلومات التي تقدمها لمؤسستنا ستظل سرية ولن يتم مشاركتها إلا حسب ما ينص عليه القانون.</p>
+</section>
+
+<section id="terms">
+    <h2>الشروط والأحكام</h2>
+    <p>باستخدام خدماتنا، فإنك توافق على الشروط والأحكام الخاصة بالمؤسسة.</p>
+</section>
+
+<footer>
+    © 2025 مؤسسة عبدالله صالح عبدالله بن عمير للتصميم
+</footer>
+
+</body>
+</html>
